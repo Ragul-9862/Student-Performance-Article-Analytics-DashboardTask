@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Title -->
+    <title>Management Dashboard</title>
+
+    <!-- Meta -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="author" content="Codedthemes" />
+    
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.svg" />
+
+    <!-- Polyfill for Resize Observer (for old Safari/iPad browsers) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/resize-observer-polyfill@1.5.1/dist/ResizeObserver.min.js"
+      defer
+    ></script>
+
+    <!-- Optional: Google Fonts (Roboto or Inter recommended) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Optional: Basic reset for better responsiveness -->
+    <style>
+      html, body, #root {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+     body{
+      font-family: Georgia, 'Times New Roman', Times, serif;
+     }
+    </style>
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+
+    <!-- Vite entry point -->
+    <script type="module" src="/src/index.jsx"></script>
+  </body>
+</html>
